@@ -614,3 +614,157 @@
 2026-12-15 09:52:41,904 - WARNING - RECORDED THEFT | Cheese | MEDIUM | Theft entries sum to 2.0 for this item.
 2026-12-15 09:52:41,919 - INFO - Mismatch report generated as JSON.
 2026-12-15 09:52:41,940 - INFO - Inventory audit completed.
+2026-12-15 13:53:05,773 - INFO - Inventory audit started.
+2026-12-15 13:53:05,809 - WARNING - POSSIBLE DUPLICATE TRANSACTION | Cheese | MEDIUM | Record #71 (ID T071) matches an earlier transaction (cheese, CONSUMPTION, 9.0 KG, 2026-12-09) and was excluded from stock calculation.
+2026-12-15 13:53:05,809 - INFO - Transactions loaded: 74
+2026-12-15 13:53:05,811 - INFO - Physical stock loaded.
+2026-12-15 13:53:05,812 - INFO - Expected stock calculated.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Chicken | HIGH | Physical count (25.0) is 102.0 below expected (127.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Bread | HIGH | Counted stock (165.0) trails expected (357.0) by 192.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Cheese | HIGH | Shortfall of 64.0 between expected (99.0) and physical (35.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Potato | HIGH | On-hand stock (85.0) sits 135.0 under expected (220.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Oil | HIGH | Physical count (80.0) is 90.0 below expected (170.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Tomato | HIGH | Counted stock (45.0) trails expected (105.0) by 60.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Lettuce | HIGH | Shortfall of 62.0 between expected (82.0) and physical (20.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Mayonnaise | HIGH | On-hand stock (18.0) sits 42.0 under expected (60.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 13:53:05,813 - WARNING - POSSIBLE STOCK LOSS / THEFT | Soft Drink | HIGH | Physical count (65.0) is 85.0 below expected (150.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,814 - WARNING - POSSIBLE STOCK LOSS / THEFT | Burger Patty | MEDIUM | Counted stock (95.0) trails expected (120.0) by 25.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,814 - WARNING - POSSIBLE STOCK LOSS / THEFT | Pizza Base | MEDIUM | Shortfall of 25.0 between expected (100.0) and physical (75.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 13:53:05,814 - WARNING - POSSIBLE STOCK LOSS / THEFT | Onion | HIGH | On-hand stock (60.0) sits 30.0 under expected (90.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 13:53:05,814 - WARNING - POSSIBLE STOCK LOSS / THEFT | Capsicum | HIGH | Physical count (35.0) is 15.0 below expected (50.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,814 - WARNING - POSSIBLE STOCK LOSS / THEFT | Cucumber | HIGH | Counted stock (28.0) trails expected (40.0) by 12.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,814 - WARNING - POSSIBLE STOCK LOSS / THEFT | Ketchup | HIGH | Shortfall of 10.0 between expected (30.0) and physical (20.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 13:53:05,814 - WARNING - POSSIBLE STOCK LOSS / THEFT | Mustard Sauce | HIGH | On-hand stock (18.0) sits 7.0 under expected (25.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 13:53:05,815 - WARNING - POSSIBLE STOCK LOSS / THEFT | Paneer | HIGH | Physical count (50.0) is 20.0 below expected (70.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,815 - WARNING - POSSIBLE STOCK LOSS / THEFT | Rice | MEDIUM | Counted stock (85.0) trails expected (100.0) by 15.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,815 - WARNING - POSSIBLE STOCK LOSS / THEFT | Flour | MEDIUM | Shortfall of 30.0 between expected (120.0) and physical (90.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 13:53:05,816 - WARNING - POSSIBLE STOCK LOSS / THEFT | Sugar | MEDIUM | On-hand stock (45.0) sits 15.0 under expected (60.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 13:53:05,816 - WARNING - POSSIBLE STOCK LOSS / THEFT | Salt | MEDIUM | Physical count (35.0) is 5.0 below expected (40.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,816 - WARNING - POSSIBLE STOCK LOSS / THEFT | Coffee Powder | MEDIUM | Counted stock (20.0) trails expected (25.0) by 5.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,816 - WARNING - POSSIBLE STOCK LOSS / THEFT | Milk | HIGH | Shortfall of 25.0 between expected (80.0) and physical (55.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 13:53:05,816 - WARNING - POSSIBLE STOCK LOSS / THEFT | Butter | HIGH | On-hand stock (30.0) sits 20.0 under expected (50.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 13:53:05,816 - WARNING - POSSIBLE STOCK LOSS / THEFT | Chocolate Syrup | HIGH | Physical count (25.0) is 10.0 below expected (35.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,816 - WARNING - POSSIBLE STOCK LOSS / THEFT | Ice Cream | HIGH | Counted stock (40.0) trails expected (60.0) by 20.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,817 - WARNING - POSSIBLE STOCK LOSS / THEFT | Paper Cups | MEDIUM | Shortfall of 70.0 between expected (500.0) and physical (430.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 13:53:05,817 - WARNING - POSSIBLE STOCK LOSS / THEFT | Food Packaging | MEDIUM | On-hand stock (350.0) sits 50.0 under expected (400.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 13:53:05,817 - WARNING - POSSIBLE STOCK LOSS / THEFT | Cheese Slice | MEDIUM | Physical count (160.0) is 40.0 below expected (200.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 13:53:05,817 - WARNING - POSSIBLE STOCK LOSS / THEFT | Frozen Nuggets | MEDIUM | Counted stock (75.0) trails expected (100.0) by 25.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 13:53:05,817 - WARNING - NO TRANSACTION HISTORY | Burger Patty | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 13:53:05,817 - WARNING - NO TRANSACTION HISTORY | Pizza Base | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 13:53:05,818 - WARNING - NO TRANSACTION HISTORY | Onion | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 13:53:05,818 - WARNING - NO TRANSACTION HISTORY | Capsicum | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 13:53:05,818 - WARNING - NO TRANSACTION HISTORY | Cucumber | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 13:53:05,818 - WARNING - NO TRANSACTION HISTORY | Ketchup | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 13:53:05,818 - WARNING - NO TRANSACTION HISTORY | Mustard Sauce | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 13:53:05,818 - WARNING - NO TRANSACTION HISTORY | Paneer | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 13:53:05,818 - WARNING - NO TRANSACTION HISTORY | Rice | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Flour | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Sugar | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Salt | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Coffee Powder | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Milk | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Butter | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Chocolate Syrup | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Ice Cream | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Paper Cups | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Food Packaging | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 13:53:05,819 - WARNING - NO TRANSACTION HISTORY | Cheese Slice | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 13:53:05,820 - WARNING - NO TRANSACTION HISTORY | Frozen Nuggets | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 13:53:05,820 - WARNING - UNUSUAL CONSUMPTION | Chicken | HIGH | Consumption 45.00 on 2026-12-10 (record #11) exceeds twice the historical median 14.50 (threshold 29.00).
+2026-12-15 13:53:05,820 - WARNING - RECORDED WASTAGE | Chicken | MEDIUM | Logged waste volume totals 3.0 for this item.
+2026-12-15 13:53:05,821 - WARNING - RECORDED WASTAGE | Bread | MEDIUM | Recorded kitchen wastage comes to 5.0.
+2026-12-15 13:53:05,821 - WARNING - RECORDED WASTAGE | Potato | MEDIUM | Wastage entries sum to 5.0 across recorded transactions.
+2026-12-15 13:53:05,821 - WARNING - RECORDED WASTAGE | Oil | MEDIUM | Total reported waste for this item stands at 5.0.
+2026-12-15 13:53:05,821 - WARNING - RECORDED WASTAGE | Tomato | MEDIUM | Logged waste volume totals 4.0 for this item.
+2026-12-15 13:53:05,821 - WARNING - RECORDED WASTAGE | Mayonnaise | MEDIUM | Recorded kitchen wastage comes to 2.0.
+2026-12-15 13:53:05,821 - WARNING - DAMAGED STOCK | Chicken | MEDIUM | Damaged stock recorded at 2.0 units/weight.
+2026-12-15 13:53:05,821 - WARNING - DAMAGED STOCK | Cheese | MEDIUM | Reported damage totals 4.0 for this item.
+2026-12-15 13:53:05,821 - WARNING - DAMAGED STOCK | Oil | MEDIUM | Cumulative damaged quantity logged is 3.0.
+2026-12-15 13:53:05,821 - WARNING - DAMAGED STOCK | Lettuce | MEDIUM | Damage logs show 3.0 affected by physical or handling damage.
+2026-12-15 13:53:05,821 - WARNING - EXPIRED STOCK | Chicken | MEDIUM | Expired inventory logged at 5.0.
+2026-12-15 13:53:05,821 - WARNING - EXPIRED STOCK | Bread | MEDIUM | Total expired stock recorded is 8.0.
+2026-12-15 13:53:05,822 - WARNING - EXPIRED STOCK | Cheese | MEDIUM | Expiry entries add up to 3.0 for this item.
+2026-12-15 13:53:05,822 - WARNING - EXPIRED STOCK | Potato | MEDIUM | Logged expiration volume reaches 10.0.
+2026-12-15 13:53:05,822 - WARNING - EXPIRED STOCK | Tomato | MEDIUM | Expired inventory logged at 8.0.
+2026-12-15 13:53:05,822 - WARNING - EXPIRED STOCK | Lettuce | MEDIUM | Total expired stock recorded is 6.0.
+2026-12-15 13:53:05,822 - WARNING - RECORDED THEFT | Chicken | MEDIUM | Recorded theft/shrinkage incident totals 4.0.
+2026-12-15 13:53:05,822 - WARNING - RECORDED THEFT | Cheese | MEDIUM | Theft entries sum to 2.0 for this item.
+2026-12-15 13:53:05,830 - INFO - Mismatch report generated as JSON.
+2026-12-15 13:53:05,830 - INFO - Inventory audit completed.
+2026-12-15 14:42:33,949 - INFO - Inventory audit started.
+2026-12-15 14:42:34,494 - WARNING - POSSIBLE DUPLICATE TRANSACTION | Cheese | MEDIUM | Record #71 (ID T071) matches an earlier transaction (cheese, CONSUMPTION, 9.0 KG, 2026-12-09) and was excluded from stock calculation.
+2026-12-15 14:42:34,494 - INFO - Transactions loaded: 74
+2026-12-15 14:42:34,638 - INFO - Physical stock loaded.
+2026-12-15 14:42:34,758 - INFO - Expected stock calculated.
+2026-12-15 14:42:34,870 - WARNING - POSSIBLE STOCK LOSS / THEFT | Chicken | HIGH | Physical count (25.0) is 102.0 below expected (127.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,871 - WARNING - POSSIBLE STOCK LOSS / THEFT | Bread | HIGH | Counted stock (165.0) trails expected (357.0) by 192.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,871 - WARNING - POSSIBLE STOCK LOSS / THEFT | Cheese | HIGH | Shortfall of 64.0 between expected (99.0) and physical (35.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 14:42:34,871 - WARNING - POSSIBLE STOCK LOSS / THEFT | Potato | HIGH | On-hand stock (85.0) sits 135.0 under expected (220.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 14:42:34,871 - WARNING - POSSIBLE STOCK LOSS / THEFT | Oil | HIGH | Physical count (80.0) is 90.0 below expected (170.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,875 - WARNING - POSSIBLE STOCK LOSS / THEFT | Tomato | HIGH | Counted stock (45.0) trails expected (105.0) by 60.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,876 - WARNING - POSSIBLE STOCK LOSS / THEFT | Lettuce | HIGH | Shortfall of 62.0 between expected (82.0) and physical (20.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 14:42:34,876 - WARNING - POSSIBLE STOCK LOSS / THEFT | Mayonnaise | HIGH | On-hand stock (18.0) sits 42.0 under expected (60.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 14:42:34,876 - WARNING - POSSIBLE STOCK LOSS / THEFT | Soft Drink | HIGH | Physical count (65.0) is 85.0 below expected (150.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,876 - WARNING - POSSIBLE STOCK LOSS / THEFT | Burger Patty | MEDIUM | Counted stock (95.0) trails expected (120.0) by 25.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,876 - WARNING - POSSIBLE STOCK LOSS / THEFT | Pizza Base | MEDIUM | Shortfall of 25.0 between expected (100.0) and physical (75.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 14:42:34,876 - WARNING - POSSIBLE STOCK LOSS / THEFT | Onion | HIGH | On-hand stock (60.0) sits 30.0 under expected (90.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 14:42:34,876 - WARNING - POSSIBLE STOCK LOSS / THEFT | Capsicum | HIGH | Physical count (35.0) is 15.0 below expected (50.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,877 - WARNING - POSSIBLE STOCK LOSS / THEFT | Cucumber | HIGH | Counted stock (28.0) trails expected (40.0) by 12.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,877 - WARNING - POSSIBLE STOCK LOSS / THEFT | Ketchup | HIGH | Shortfall of 10.0 between expected (30.0) and physical (20.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 14:42:34,877 - WARNING - POSSIBLE STOCK LOSS / THEFT | Mustard Sauce | HIGH | On-hand stock (18.0) sits 7.0 under expected (25.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 14:42:34,877 - WARNING - POSSIBLE STOCK LOSS / THEFT | Paneer | HIGH | Physical count (50.0) is 20.0 below expected (70.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,877 - WARNING - POSSIBLE STOCK LOSS / THEFT | Rice | MEDIUM | Counted stock (85.0) trails expected (100.0) by 15.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,877 - WARNING - POSSIBLE STOCK LOSS / THEFT | Flour | MEDIUM | Shortfall of 30.0 between expected (120.0) and physical (90.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 14:42:34,878 - WARNING - POSSIBLE STOCK LOSS / THEFT | Sugar | MEDIUM | On-hand stock (45.0) sits 15.0 under expected (60.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 14:42:34,878 - WARNING - POSSIBLE STOCK LOSS / THEFT | Salt | MEDIUM | Physical count (35.0) is 5.0 below expected (40.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,878 - WARNING - POSSIBLE STOCK LOSS / THEFT | Coffee Powder | MEDIUM | Counted stock (20.0) trails expected (25.0) by 5.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,878 - WARNING - POSSIBLE STOCK LOSS / THEFT | Milk | HIGH | Shortfall of 25.0 between expected (80.0) and physical (55.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 14:42:34,878 - WARNING - POSSIBLE STOCK LOSS / THEFT | Butter | HIGH | On-hand stock (30.0) sits 20.0 under expected (50.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 14:42:34,878 - WARNING - POSSIBLE STOCK LOSS / THEFT | Chocolate Syrup | HIGH | Physical count (25.0) is 10.0 below expected (35.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,878 - WARNING - POSSIBLE STOCK LOSS / THEFT | Ice Cream | HIGH | Counted stock (40.0) trails expected (60.0) by 20.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,879 - WARNING - POSSIBLE STOCK LOSS / THEFT | Paper Cups | MEDIUM | Shortfall of 70.0 between expected (500.0) and physical (430.0); may point to missed consumption entries, expiry, or pilferage.
+2026-12-15 14:42:34,879 - WARNING - POSSIBLE STOCK LOSS / THEFT | Food Packaging | MEDIUM | On-hand stock (350.0) sits 50.0 under expected (400.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+2026-12-15 14:42:34,879 - WARNING - POSSIBLE STOCK LOSS / THEFT | Cheese Slice | MEDIUM | Physical count (160.0) is 40.0 below expected (200.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+2026-12-15 14:42:34,879 - WARNING - POSSIBLE STOCK LOSS / THEFT | Frozen Nuggets | MEDIUM | Counted stock (75.0) trails expected (100.0) by 25.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+2026-12-15 14:42:34,963 - WARNING - NO TRANSACTION HISTORY | Burger Patty | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 14:42:34,963 - WARNING - NO TRANSACTION HISTORY | Pizza Base | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 14:42:34,964 - WARNING - NO TRANSACTION HISTORY | Onion | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 14:42:34,964 - WARNING - NO TRANSACTION HISTORY | Capsicum | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 14:42:34,964 - WARNING - NO TRANSACTION HISTORY | Cucumber | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 14:42:34,964 - WARNING - NO TRANSACTION HISTORY | Ketchup | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 14:42:34,964 - WARNING - NO TRANSACTION HISTORY | Mustard Sauce | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 14:42:34,964 - WARNING - NO TRANSACTION HISTORY | Paneer | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 14:42:34,965 - WARNING - NO TRANSACTION HISTORY | Rice | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 14:42:34,965 - WARNING - NO TRANSACTION HISTORY | Flour | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 14:42:34,965 - WARNING - NO TRANSACTION HISTORY | Sugar | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 14:42:34,965 - WARNING - NO TRANSACTION HISTORY | Salt | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 14:42:34,965 - WARNING - NO TRANSACTION HISTORY | Coffee Powder | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 14:42:34,965 - WARNING - NO TRANSACTION HISTORY | Milk | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 14:42:34,966 - WARNING - NO TRANSACTION HISTORY | Butter | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 14:42:34,966 - WARNING - NO TRANSACTION HISTORY | Chocolate Syrup | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 14:42:34,966 - WARNING - NO TRANSACTION HISTORY | Ice Cream | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 14:42:34,966 - WARNING - NO TRANSACTION HISTORY | Paper Cups | LOW | Item appears on physical stock without any matching movement entries.
+2026-12-15 14:42:34,967 - WARNING - NO TRANSACTION HISTORY | Food Packaging | LOW | Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+2026-12-15 14:42:34,967 - WARNING - NO TRANSACTION HISTORY | Cheese Slice | LOW | No purchases, usage, or adjustments found for this registered item.
+2026-12-15 14:42:34,967 - WARNING - NO TRANSACTION HISTORY | Frozen Nuggets | LOW | No transactions recorded for this item during the audit period.
+2026-12-15 14:42:35,002 - WARNING - UNUSUAL CONSUMPTION | Chicken | HIGH | Consumption 45.00 on 2026-12-10 (record #11) exceeds twice the historical median 14.50 (threshold 29.00).
+2026-12-15 14:42:35,100 - WARNING - RECORDED WASTAGE | Chicken | MEDIUM | Logged waste volume totals 3.0 for this item.
+2026-12-15 14:42:35,100 - WARNING - RECORDED WASTAGE | Bread | MEDIUM | Recorded kitchen wastage comes to 5.0.
+2026-12-15 14:42:35,100 - WARNING - RECORDED WASTAGE | Potato | MEDIUM | Wastage entries sum to 5.0 across recorded transactions.
+2026-12-15 14:42:35,100 - WARNING - RECORDED WASTAGE | Oil | MEDIUM | Total reported waste for this item stands at 5.0.
+2026-12-15 14:42:35,100 - WARNING - RECORDED WASTAGE | Tomato | MEDIUM | Logged waste volume totals 4.0 for this item.
+2026-12-15 14:42:35,100 - WARNING - RECORDED WASTAGE | Mayonnaise | MEDIUM | Recorded kitchen wastage comes to 2.0.
+2026-12-15 14:42:35,101 - WARNING - DAMAGED STOCK | Chicken | MEDIUM | Damaged stock recorded at 2.0 units/weight.
+2026-12-15 14:42:35,101 - WARNING - DAMAGED STOCK | Cheese | MEDIUM | Reported damage totals 4.0 for this item.
+2026-12-15 14:42:35,101 - WARNING - DAMAGED STOCK | Oil | MEDIUM | Cumulative damaged quantity logged is 3.0.
+2026-12-15 14:42:35,101 - WARNING - DAMAGED STOCK | Lettuce | MEDIUM | Damage logs show 3.0 affected by physical or handling damage.
+2026-12-15 14:42:35,101 - WARNING - EXPIRED STOCK | Chicken | MEDIUM | Expired inventory logged at 5.0.
+2026-12-15 14:42:35,101 - WARNING - EXPIRED STOCK | Bread | MEDIUM | Total expired stock recorded is 8.0.
+2026-12-15 14:42:35,101 - WARNING - EXPIRED STOCK | Cheese | MEDIUM | Expiry entries add up to 3.0 for this item.
+2026-12-15 14:42:35,102 - WARNING - EXPIRED STOCK | Potato | MEDIUM | Logged expiration volume reaches 10.0.
+2026-12-15 14:42:35,102 - WARNING - EXPIRED STOCK | Tomato | MEDIUM | Expired inventory logged at 8.0.
+2026-12-15 14:42:35,102 - WARNING - EXPIRED STOCK | Lettuce | MEDIUM | Total expired stock recorded is 6.0.
+2026-12-15 14:42:35,102 - WARNING - RECORDED THEFT | Chicken | MEDIUM | Recorded theft/shrinkage incident totals 4.0.
+2026-12-15 14:42:35,102 - WARNING - RECORDED THEFT | Cheese | MEDIUM | Theft entries sum to 2.0 for this item.
+2026-12-15 14:42:35,417 - INFO - Mismatch report generated as JSON.
+2026-12-15 14:42:35,438 - INFO - Inventory audit completed.
