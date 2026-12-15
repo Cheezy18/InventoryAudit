@@ -379,6 +379,15 @@ class InventoryAudit:
                 self.expected[item] -= converted_qty
         logging.info("Expected stock calculated.")
 
+        def calculate_closing_stock(self, item):
+            """
+            Calculate closing stock for a specific inventory item.
+            """
+            if item not in self.expected:
+                return 0.0
+
+            return round(self.expected[item], 4)
+    
     def detect_negative_stock(self):
         for item, exp_val in self.expected.items():
             if exp_val < -self.FLOAT_TOLERANCE:
