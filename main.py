@@ -387,7 +387,7 @@ class InventoryAudit:
                 "DAMAGE", "EXPIRED", "THEFT", "ADJUSTMENT_OUT"
             ]:
                 self.expected[item] -= converted_qty
-        logging.info("Expected stock calculated.")
+        logging.info("Stock validation: expected stock calculated.")
 
     def detect_negative_stock(self):
         for item, exp_val in self.expected.items():
