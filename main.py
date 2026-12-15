@@ -377,7 +377,7 @@ class InventoryAudit:
                 "DAMAGE", "EXPIRED", "THEFT", "ADJUSTMENT_OUT"
             ]:
                 self.expected[item] -= converted_qty
-        logging.info("Expected stock calculated.")
+        logging.info("Inventory management: expected stock calculated.")
 
         def calculate_closing_stock(self, item):
             """
