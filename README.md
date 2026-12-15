@@ -238,4 +238,4 @@ GitHub: [@Cheezy18](https://github.com/Cheezy18)
 
 ---
 
-*This project was developed to improve inventory accuracy, identify stock inconsistencies, and support better inventory management in Quick Service Restaurant operations.*t
+*This project was developed to improve inventory accuracy, identify stock inconsistencies, and support better inventory management in Quick Service Restaurant operations.
