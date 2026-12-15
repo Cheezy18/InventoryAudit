@@ -1,0 +1,671 @@
+
+======================================================================
+       QSR INVENTORY AUDIT AND ANOMALY REPORT
+======================================================================
+
+Issue Number: 1
+-------------------------------------------------------
+Issue: POSSIBLE DUPLICATE TRANSACTION
+Item: Cheese
+Severity: MEDIUM
+Possible Reason: Record #71 (ID T071) matches an earlier transaction (cheese, CONSUMPTION, 9.0 KG, 2026-12-09) and was excluded from stock calculation.
+Recommended Action: Verify original transaction records and remove if duplicate.
+
+Issue Number: 2
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Chicken
+Severity: HIGH
+Expected Stock: 127.0
+Physical Stock: 25.0
+Difference: -102.0
+Possible Reason: Physical count (25.0) is 102.0 below expected (127.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 3
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Bread
+Severity: HIGH
+Expected Stock: 357.0
+Physical Stock: 165.0
+Difference: -192.0
+Possible Reason: Counted stock (165.0) trails expected (357.0) by 192.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 4
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Cheese
+Severity: HIGH
+Expected Stock: 99.0
+Physical Stock: 35.0
+Difference: -64.0
+Possible Reason: Shortfall of 64.0 between expected (99.0) and physical (35.0); may point to missed consumption entries, expiry, or pilferage.
+Recommended Action: Conduct a spot recount, reconcile recipe/consumption entries, and investigate potential shrinkage.
+
+Issue Number: 5
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Potato
+Severity: HIGH
+Expected Stock: 220.0
+Physical Stock: 85.0
+Difference: -135.0
+Possible Reason: On-hand stock (85.0) sits 135.0 under expected (220.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+Recommended Action: Confirm on-hand inventory, review recent delivery/waste records, and tighten stock access controls.
+
+Issue Number: 6
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Oil
+Severity: HIGH
+Expected Stock: 170.0
+Physical Stock: 80.0
+Difference: -90.0
+Possible Reason: Physical count (80.0) is 90.0 below expected (170.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 7
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Tomato
+Severity: HIGH
+Expected Stock: 105.0
+Physical Stock: 45.0
+Difference: -60.0
+Possible Reason: Counted stock (45.0) trails expected (105.0) by 60.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 8
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Lettuce
+Severity: HIGH
+Expected Stock: 82.0
+Physical Stock: 20.0
+Difference: -62.0
+Possible Reason: Shortfall of 62.0 between expected (82.0) and physical (20.0); may point to missed consumption entries, expiry, or pilferage.
+Recommended Action: Conduct a spot recount, reconcile recipe/consumption entries, and investigate potential shrinkage.
+
+Issue Number: 9
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Mayonnaise
+Severity: HIGH
+Expected Stock: 60.0
+Physical Stock: 18.0
+Difference: -42.0
+Possible Reason: On-hand stock (18.0) sits 42.0 under expected (60.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+Recommended Action: Confirm on-hand inventory, review recent delivery/waste records, and tighten stock access controls.
+
+Issue Number: 10
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Soft Drink
+Severity: HIGH
+Expected Stock: 150.0
+Physical Stock: 65.0
+Difference: -85.0
+Possible Reason: Physical count (65.0) is 85.0 below expected (150.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 11
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Burger Patty
+Severity: MEDIUM
+Expected Stock: 120.0
+Physical Stock: 95.0
+Difference: -25.0
+Possible Reason: Counted stock (95.0) trails expected (120.0) by 25.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 12
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Pizza Base
+Severity: MEDIUM
+Expected Stock: 100.0
+Physical Stock: 75.0
+Difference: -25.0
+Possible Reason: Shortfall of 25.0 between expected (100.0) and physical (75.0); may point to missed consumption entries, expiry, or pilferage.
+Recommended Action: Conduct a spot recount, reconcile recipe/consumption entries, and investigate potential shrinkage.
+
+Issue Number: 13
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Onion
+Severity: HIGH
+Expected Stock: 90.0
+Physical Stock: 60.0
+Difference: -30.0
+Possible Reason: On-hand stock (60.0) sits 30.0 under expected (90.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+Recommended Action: Confirm on-hand inventory, review recent delivery/waste records, and tighten stock access controls.
+
+Issue Number: 14
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Capsicum
+Severity: HIGH
+Expected Stock: 50.0
+Physical Stock: 35.0
+Difference: -15.0
+Possible Reason: Physical count (35.0) is 15.0 below expected (50.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 15
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Cucumber
+Severity: HIGH
+Expected Stock: 40.0
+Physical Stock: 28.0
+Difference: -12.0
+Possible Reason: Counted stock (28.0) trails expected (40.0) by 12.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 16
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Ketchup
+Severity: HIGH
+Expected Stock: 30.0
+Physical Stock: 20.0
+Difference: -10.0
+Possible Reason: Shortfall of 10.0 between expected (30.0) and physical (20.0); may point to missed consumption entries, expiry, or pilferage.
+Recommended Action: Conduct a spot recount, reconcile recipe/consumption entries, and investigate potential shrinkage.
+
+Issue Number: 17
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Mustard Sauce
+Severity: HIGH
+Expected Stock: 25.0
+Physical Stock: 18.0
+Difference: -7.0
+Possible Reason: On-hand stock (18.0) sits 7.0 under expected (25.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+Recommended Action: Confirm on-hand inventory, review recent delivery/waste records, and tighten stock access controls.
+
+Issue Number: 18
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Paneer
+Severity: HIGH
+Expected Stock: 70.0
+Physical Stock: 50.0
+Difference: -20.0
+Possible Reason: Physical count (50.0) is 20.0 below expected (70.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 19
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Rice
+Severity: MEDIUM
+Expected Stock: 100.0
+Physical Stock: 85.0
+Difference: -15.0
+Possible Reason: Counted stock (85.0) trails expected (100.0) by 15.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 20
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Flour
+Severity: MEDIUM
+Expected Stock: 120.0
+Physical Stock: 90.0
+Difference: -30.0
+Possible Reason: Shortfall of 30.0 between expected (120.0) and physical (90.0); may point to missed consumption entries, expiry, or pilferage.
+Recommended Action: Conduct a spot recount, reconcile recipe/consumption entries, and investigate potential shrinkage.
+
+Issue Number: 21
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Sugar
+Severity: MEDIUM
+Expected Stock: 60.0
+Physical Stock: 45.0
+Difference: -15.0
+Possible Reason: On-hand stock (45.0) sits 15.0 under expected (60.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+Recommended Action: Confirm on-hand inventory, review recent delivery/waste records, and tighten stock access controls.
+
+Issue Number: 22
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Salt
+Severity: MEDIUM
+Expected Stock: 40.0
+Physical Stock: 35.0
+Difference: -5.0
+Possible Reason: Physical count (35.0) is 5.0 below expected (40.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 23
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Coffee Powder
+Severity: MEDIUM
+Expected Stock: 25.0
+Physical Stock: 20.0
+Difference: -5.0
+Possible Reason: Counted stock (20.0) trails expected (25.0) by 5.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 24
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Milk
+Severity: HIGH
+Expected Stock: 80.0
+Physical Stock: 55.0
+Difference: -25.0
+Possible Reason: Shortfall of 25.0 between expected (80.0) and physical (55.0); may point to missed consumption entries, expiry, or pilferage.
+Recommended Action: Conduct a spot recount, reconcile recipe/consumption entries, and investigate potential shrinkage.
+
+Issue Number: 25
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Butter
+Severity: HIGH
+Expected Stock: 50.0
+Physical Stock: 30.0
+Difference: -20.0
+Possible Reason: On-hand stock (30.0) sits 20.0 under expected (50.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+Recommended Action: Confirm on-hand inventory, review recent delivery/waste records, and tighten stock access controls.
+
+Issue Number: 26
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Chocolate Syrup
+Severity: HIGH
+Expected Stock: 35.0
+Physical Stock: 25.0
+Difference: -10.0
+Possible Reason: Physical count (25.0) is 10.0 below expected (35.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 27
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Ice Cream
+Severity: HIGH
+Expected Stock: 60.0
+Physical Stock: 40.0
+Difference: -20.0
+Possible Reason: Counted stock (40.0) trails expected (60.0) by 20.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 28
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Paper Cups
+Severity: MEDIUM
+Expected Stock: 500.0
+Physical Stock: 430.0
+Difference: -70.0
+Possible Reason: Shortfall of 70.0 between expected (500.0) and physical (430.0); may point to missed consumption entries, expiry, or pilferage.
+Recommended Action: Conduct a spot recount, reconcile recipe/consumption entries, and investigate potential shrinkage.
+
+Issue Number: 29
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Food Packaging
+Severity: MEDIUM
+Expected Stock: 400.0
+Physical Stock: 350.0
+Difference: -50.0
+Possible Reason: On-hand stock (350.0) sits 50.0 under expected (400.0); investigate unrecorded waste, handling damage, or missing POS deductions.
+Recommended Action: Confirm on-hand inventory, review recent delivery/waste records, and tighten stock access controls.
+
+Issue Number: 30
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Cheese Slice
+Severity: MEDIUM
+Expected Stock: 200.0
+Physical Stock: 160.0
+Difference: -40.0
+Possible Reason: Physical count (160.0) is 40.0 below expected (200.0); could reflect unlogged prep waste, spoilage, or shrinkage.
+Recommended Action: Recount shelf/cold-room stock, cross-check kitchen waste logs, and review shift handovers.
+
+Issue Number: 31
+-------------------------------------------------------
+Issue: POSSIBLE STOCK LOSS / THEFT
+Item: Frozen Nuggets
+Severity: MEDIUM
+Expected Stock: 100.0
+Physical Stock: 75.0
+Difference: -25.0
+Possible Reason: Counted stock (75.0) trails expected (100.0) by 25.0; check kitchen usage logs, damaged goods, or unauthorized removal.
+Recommended Action: Verify physical count, audit prep/portion sheets, and check storage for expired or damaged units.
+
+Issue Number: 32
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Burger Patty
+Severity: LOW
+Possible Reason: No transactions recorded for this item during the audit period.
+Recommended Action: Check whether transactions are missing or if the item was idle.
+
+Issue Number: 33
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Pizza Base
+Severity: LOW
+Possible Reason: Item appears on physical stock without any matching movement entries.
+Recommended Action: Verify POS/purchasing exports and confirm whether stock moved without entry.
+
+Issue Number: 34
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Onion
+Severity: LOW
+Possible Reason: Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+Recommended Action: Confirm item status with store lead and check for unposted daily logs.
+
+Issue Number: 35
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Capsicum
+Severity: LOW
+Possible Reason: No purchases, usage, or adjustments found for this registered item.
+Recommended Action: Review recent transaction batches to ensure no rows were filtered or skipped.
+
+Issue Number: 36
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Cucumber
+Severity: LOW
+Possible Reason: No transactions recorded for this item during the audit period.
+Recommended Action: Check whether transactions are missing or if the item was idle.
+
+Issue Number: 37
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Ketchup
+Severity: LOW
+Possible Reason: Item appears on physical stock without any matching movement entries.
+Recommended Action: Verify POS/purchasing exports and confirm whether stock moved without entry.
+
+Issue Number: 38
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Mustard Sauce
+Severity: LOW
+Possible Reason: Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+Recommended Action: Confirm item status with store lead and check for unposted daily logs.
+
+Issue Number: 39
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Paneer
+Severity: LOW
+Possible Reason: No purchases, usage, or adjustments found for this registered item.
+Recommended Action: Review recent transaction batches to ensure no rows were filtered or skipped.
+
+Issue Number: 40
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Rice
+Severity: LOW
+Possible Reason: No transactions recorded for this item during the audit period.
+Recommended Action: Check whether transactions are missing or if the item was idle.
+
+Issue Number: 41
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Flour
+Severity: LOW
+Possible Reason: Item appears on physical stock without any matching movement entries.
+Recommended Action: Verify POS/purchasing exports and confirm whether stock moved without entry.
+
+Issue Number: 42
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Sugar
+Severity: LOW
+Possible Reason: Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+Recommended Action: Confirm item status with store lead and check for unposted daily logs.
+
+Issue Number: 43
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Salt
+Severity: LOW
+Possible Reason: No purchases, usage, or adjustments found for this registered item.
+Recommended Action: Review recent transaction batches to ensure no rows were filtered or skipped.
+
+Issue Number: 44
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Coffee Powder
+Severity: LOW
+Possible Reason: No transactions recorded for this item during the audit period.
+Recommended Action: Check whether transactions are missing or if the item was idle.
+
+Issue Number: 45
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Milk
+Severity: LOW
+Possible Reason: Item appears on physical stock without any matching movement entries.
+Recommended Action: Verify POS/purchasing exports and confirm whether stock moved without entry.
+
+Issue Number: 46
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Butter
+Severity: LOW
+Possible Reason: Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+Recommended Action: Confirm item status with store lead and check for unposted daily logs.
+
+Issue Number: 47
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Chocolate Syrup
+Severity: LOW
+Possible Reason: No purchases, usage, or adjustments found for this registered item.
+Recommended Action: Review recent transaction batches to ensure no rows were filtered or skipped.
+
+Issue Number: 48
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Ice Cream
+Severity: LOW
+Possible Reason: No transactions recorded for this item during the audit period.
+Recommended Action: Check whether transactions are missing or if the item was idle.
+
+Issue Number: 49
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Paper Cups
+Severity: LOW
+Possible Reason: Item appears on physical stock without any matching movement entries.
+Recommended Action: Verify POS/purchasing exports and confirm whether stock moved without entry.
+
+Issue Number: 50
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Food Packaging
+Severity: LOW
+Possible Reason: Zero transaction activity logged; may indicate an unrecorded count or inactive item.
+Recommended Action: Confirm item status with store lead and check for unposted daily logs.
+
+Issue Number: 51
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Cheese Slice
+Severity: LOW
+Possible Reason: No purchases, usage, or adjustments found for this registered item.
+Recommended Action: Review recent transaction batches to ensure no rows were filtered or skipped.
+
+Issue Number: 52
+-------------------------------------------------------
+Issue: NO TRANSACTION HISTORY
+Item: Frozen Nuggets
+Severity: LOW
+Possible Reason: No transactions recorded for this item during the audit period.
+Recommended Action: Check whether transactions are missing or if the item was idle.
+
+Issue Number: 53
+-------------------------------------------------------
+Issue: UNUSUAL CONSUMPTION
+Item: Chicken
+Severity: HIGH
+Possible Reason: Consumption 45.00 on 2026-12-10 (record #11) exceeds twice the historical median 14.50 (threshold 29.00).
+Recommended Action: Inspect kitchen usage, portion sizes, and wastage records.
+
+Issue Number: 54
+-------------------------------------------------------
+Issue: RECORDED WASTAGE
+Item: Chicken
+Severity: MEDIUM
+Possible Reason: Logged waste volume totals 3.0 for this item.
+Recommended Action: Review prep trimmings, batch sizing, and line-handling habits.
+
+Issue Number: 55
+-------------------------------------------------------
+Issue: RECORDED WASTAGE
+Item: Bread
+Severity: MEDIUM
+Possible Reason: Recorded kitchen wastage comes to 5.0.
+Recommended Action: Check cooking overproduction, holding times, and station waste logs.
+
+Issue Number: 56
+-------------------------------------------------------
+Issue: RECORDED WASTAGE
+Item: Potato
+Severity: MEDIUM
+Possible Reason: Wastage entries sum to 5.0 across recorded transactions.
+Recommended Action: Audit prep procedures and verify whether portion waste is rising.
+
+Issue Number: 57
+-------------------------------------------------------
+Issue: RECORDED WASTAGE
+Item: Oil
+Severity: MEDIUM
+Possible Reason: Total reported waste for this item stands at 5.0.
+Recommended Action: Inspect prep stations and confirm waste reasons are tagged accurately.
+
+Issue Number: 58
+-------------------------------------------------------
+Issue: RECORDED WASTAGE
+Item: Tomato
+Severity: MEDIUM
+Possible Reason: Logged waste volume totals 4.0 for this item.
+Recommended Action: Review prep trimmings, batch sizing, and line-handling habits.
+
+Issue Number: 59
+-------------------------------------------------------
+Issue: RECORDED WASTAGE
+Item: Mayonnaise
+Severity: MEDIUM
+Possible Reason: Recorded kitchen wastage comes to 2.0.
+Recommended Action: Check cooking overproduction, holding times, and station waste logs.
+
+Issue Number: 60
+-------------------------------------------------------
+Issue: DAMAGED STOCK
+Item: Chicken
+Severity: MEDIUM
+Possible Reason: Damaged stock recorded at 2.0 units/weight.
+Recommended Action: Inspect cold/dry storage shelves, packaging strength, and handling.
+
+Issue Number: 61
+-------------------------------------------------------
+Issue: DAMAGED STOCK
+Item: Cheese
+Severity: MEDIUM
+Possible Reason: Reported damage totals 4.0 for this item.
+Recommended Action: Check delivery unloading care, stacking height, and storage conditions.
+
+Issue Number: 62
+-------------------------------------------------------
+Issue: DAMAGED STOCK
+Item: Oil
+Severity: MEDIUM
+Possible Reason: Cumulative damaged quantity logged is 3.0.
+Recommended Action: Review bin placement, moisture/temperature exposure, and staff handling.
+
+Issue Number: 63
+-------------------------------------------------------
+Issue: DAMAGED STOCK
+Item: Lettuce
+Severity: MEDIUM
+Possible Reason: Damage logs show 3.0 affected by physical or handling damage.
+Recommended Action: Tighten transport/storage care and check crates or bags on arrival.
+
+Issue Number: 64
+-------------------------------------------------------
+Issue: EXPIRED STOCK
+Item: Chicken
+Severity: MEDIUM
+Possible Reason: Expired inventory logged at 5.0.
+Recommended Action: Enforce FIFO rotation and check date labels during receiving.
+
+Issue Number: 65
+-------------------------------------------------------
+Issue: EXPIRED STOCK
+Item: Bread
+Severity: MEDIUM
+Possible Reason: Total expired stock recorded is 8.0.
+Recommended Action: Review shelf-life tracking, order quantities, and front-to-back rotation.
+
+Issue Number: 66
+-------------------------------------------------------
+Issue: EXPIRED STOCK
+Item: Cheese
+Severity: MEDIUM
+Possible Reason: Expiry entries add up to 3.0 for this item.
+Recommended Action: Audit par levels against daily usage and verify FEFO/FIFO compliance.
+
+Issue Number: 67
+-------------------------------------------------------
+Issue: EXPIRED STOCK
+Item: Potato
+Severity: MEDIUM
+Possible Reason: Logged expiration volume reaches 10.0.
+Recommended Action: Check batch dates on storage racks and reduce over-ordering.
+
+Issue Number: 68
+-------------------------------------------------------
+Issue: EXPIRED STOCK
+Item: Tomato
+Severity: MEDIUM
+Possible Reason: Expired inventory logged at 8.0.
+Recommended Action: Enforce FIFO rotation and check date labels during receiving.
+
+Issue Number: 69
+-------------------------------------------------------
+Issue: EXPIRED STOCK
+Item: Lettuce
+Severity: MEDIUM
+Possible Reason: Total expired stock recorded is 6.0.
+Recommended Action: Review shelf-life tracking, order quantities, and front-to-back rotation.
+
+Issue Number: 70
+-------------------------------------------------------
+Issue: RECORDED THEFT
+Item: Chicken
+Severity: MEDIUM
+Possible Reason: Recorded theft/shrinkage incident totals 4.0.
+Recommended Action: Investigate the logged incident, review CCTV/access, and tighten controls.
+
+Issue Number: 71
+-------------------------------------------------------
+Issue: RECORDED THEFT
+Item: Cheese
+Severity: MEDIUM
+Possible Reason: Theft entries sum to 2.0 for this item.
+Recommended Action: Follow up on incident reports and restrict back-of-house stock access.
+
+======================================================================
+                 AUDIT SUMMARY
+======================================================================
+Total Issues: 71
+HIGH Severity: 20
+MEDIUM Severity: 30
+LOW Severity: 21
+======================================================================
