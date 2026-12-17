@@ -571,31 +571,42 @@ class InventoryAudit:
                         action=action_tpl
                     )
 
-    def build_report_lines(self):
-        lines = ["", "=" * 70, "       QSR INVENTORY AUDIT AND ANOMALY REPORT", "=" * 70]
-        if not self.report:
-            lines.append("\nNo discrepancies found!")
-        for number, record in enumerate(self.report, start=1):
-            lines.append(f"\nIssue Number: {number}")
-            lines.append("-" * 55)
-            lines.append(f"Issue: {record['Issue']}")
-            lines.append(f"Item: {record['Item']}")
-            lines.append(f"Severity: {record['Severity']}")
-            if record["Expected Stock"] != "":
-                lines.append(f"Expected Stock: {record['Expected Stock']}")
-                lines.append(f"Physical Stock: {record['Physical Stock']}")
-                lines.append(f"Difference: {record['Difference']}")
-            lines.append(f"Possible Reason: {record['Possible Reason']}")
-            lines.append(f"Recommended Action: {record['Recommended Action']}")
-        lines.extend([
-            "", "=" * 70, "                 AUDIT SUMMARY", "=" * 70,
-            f"Total Issues: {len(self.report)}",
-            f"HIGH Severity: {self.severity_count['HIGH']}",
-            f"MEDIUM Severity: {self.severity_count['MEDIUM']}",
-            f"LOW Severity: {self.severity_count['LOW']}", "=" * 70
-        ])
-        return lines
+        def build_report_lines(self):
+            lines = [
+                "",
+                "=" * 70,
+                "       QSR INVENTORY AUDIT AND ANOMALY REPORT",
+                "=" * 70,
+                f"Report Generated At: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"
+            ]
 
+            if not self.report:
+                lines.append("\nNo discrepancies found!")
+
+            for number, record in enumerate(self.report, start=1):
+                lines.append(f"\nIssue Number: {number}")
+                lines.append("-" * 55)
+                lines.append(f"Issue: {record['Issue']}")
+                lines.append(f"Item: {record['Item']}")
+                lines.append(f"Severity: {record['Severity']}")
+
+                if record["Expected Stock"] != "":
+                    lines.append(f"Expected Stock: {record['Expected Stock']}")
+                    lines.append(f"Physical Stock: {record['Physical Stock']}")
+                    lines.append(f"Difference: {record['Difference']}")
+
+                lines.append(f"Possible Reason: {record['Possible Reason']}")
+                lines.append(f"Recommended Action: {record['Recommended Action']}")
+
+            lines.extend([
+                "", "=" * 70, "                 AUDIT SUMMARY", "=" * 70,
+                f"Total Issues: {len(self.report)}",
+                f"HIGH Severity: {self.severity_count['HIGH']}",
+                f"MEDIUM Severity: {self.severity_count['MEDIUM']}",
+                f"LOW Severity: {self.severity_count['LOW']}", "=" * 70
+            ])
+
+            return lines
     def build_report_payload(self):
         issues_with_numbers = []
         for number, record in enumerate(self.report, start=1):
