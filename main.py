@@ -365,6 +365,16 @@ class InventoryAudit:
                 continue
             quantity = transaction["quantity"]
             ttype = transaction["type"]
+
+            if quantity < 0:
+                self.add_issue(
+                    "INVALID TRANSACTION",
+                    self.get_display_name(item),
+                    severity="HIGH",
+                    reason="Transaction quantity cannot be negative.",
+                    action="Correct the transaction quantity in the source data."
+                )
+                continue
             stock_unit = self.stock.get(item, {}).get("raw_unit", "")
             tx_unit = transaction["raw_unit"] or stock_unit
             converted_qty, _, _, _ = self.convert_to_base_unit(quantity, tx_unit)
@@ -377,17 +387,8 @@ class InventoryAudit:
                 "DAMAGE", "EXPIRED", "THEFT", "ADJUSTMENT_OUT"
             ]:
                 self.expected[item] -= converted_qty
-        logging.info("Inventory management: expected stock calculated.")
+        logging.info("Inventory management and stock validation: expected stock calculated.")
 
-        def calculate_closing_stock(self, item):
-            """
-            Calculate closing stock for a specific inventory item.
-            """
-            if item not in self.expected:
-                return 0.0
-
-            return round(self.expected[item], 4)
-    
     def detect_negative_stock(self):
         for item, exp_val in self.expected.items():
             if exp_val < -self.FLOAT_TOLERANCE:
