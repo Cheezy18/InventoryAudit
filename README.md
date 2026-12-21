@@ -28,6 +28,7 @@ This project aims to identify such discrepancies, detect unusual inventory movem
 - JSON
 - Logging
 - Git & GitHub
+- Docker
 
 ## Project Structure
 
@@ -39,11 +40,12 @@ InventoryAudit/
 ├── physical_stock.json
 ├── mismatch_report.json
 ├── inventory_audit.log
+├── Dockerfile
+├── .dockerignore
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
-
-*Note: The Python source file name may differ depending on your project setup.*
 
 ## Input Files
 
@@ -151,6 +153,7 @@ The system generates the following outputs:
 **1. mismatch_report.json**
 
 A structured report containing:
+
 - Issue number and description
 - Inventory item
 - Expected stock
@@ -168,7 +171,7 @@ Maintains application logs, including audit execution details, warnings, and err
 
 Displays a detailed inventory audit report and severity summary directly in the terminal.
 
-## How to Run
+## How to Run Using Python
 
 ### Prerequisites
 
@@ -201,7 +204,125 @@ python main.py
 
 The program will analyze the inventory records, display the mismatch report, and generate `mismatch_report.json` and `inventory_audit.log`.
 
-*Replace `main.py` with your actual Python source filename if different.*
+## Docker Implementation
+
+The project is containerized using Docker to provide a consistent environment for running the inventory audit application.
+
+### Prerequisites
+
+- Docker Desktop
+- Docker Engine
+- WSL 2 (for Windows users using the WSL 2 backend)
+
+### Docker Files
+
+**1. Dockerfile**
+
+Defines the instructions required to build the application image.
+
+```dockerfile
+FROM python:3.12-slim
+
+WORKDIR /app
+
+COPY requirements.txt .
+
+RUN pip install --no-cache-dir -r requirements.txt
+
+COPY main.py .
+COPY transactions.json .
+COPY physical_stock.json .
+
+CMD ["python", "main.py"]
+```
+
+**2. .dockerignore**
+
+Excludes unnecessary files and directories from the Docker build context.
+
+```text
+__pycache__/
+*.pyc
+.git/
+.gitignore
+```
+
+**3. requirements.txt**
+
+The application currently uses Python standard-library modules, so no external Python packages are required. The file is kept empty.
+
+### Build Docker Image
+
+Run the following command from the project directory:
+
+```bash
+docker build -t inventory-audit .
+```
+
+This builds a Docker image named `inventory-audit`.
+
+### Run Docker Container
+
+Run the application inside a Docker container:
+
+```bash
+docker run --name inventory-container inventory-audit
+```
+
+The container executes `main.py` and displays the inventory audit report in the terminal.
+
+### Docker Volume Mounting
+
+A bind mount connects the local project directory to the `/app` directory inside the container.
+
+Run the following command in Windows PowerShell:
+
+```powershell
+docker run --name inventory-container -v "${PWD}:/app" inventory-audit
+```
+
+This allows the container to access the project files and persist generated output files in the local project directory.
+
+The generated `mismatch_report.json` and `inventory_audit.log` can therefore be accessed directly from the host machine.
+
+### Environment Variables
+
+Environment variables can be passed to a Docker container during execution.
+
+```powershell
+docker run --name inventory-container `
+  -e APP_NAME=InventoryAudit `
+  -e APP_ENV=Production `
+  -v "${PWD}:/app" `
+  inventory-audit
+```
+
+The variables `APP_NAME` and `APP_ENV` demonstrate Docker runtime environment configuration. The current Python application does not read or use these variables.
+
+### Verify Container Configuration
+
+Inspect the container configuration:
+
+```bash
+docker inspect inventory-container
+```
+
+Check the container status:
+
+```bash
+docker ps -a
+```
+
+Verify generated files in PowerShell:
+
+```powershell
+Test-Path .\mismatch_report.json
+Test-Path .\inventory_audit.log
+```
+
+A `True` result confirms that the files exist in the local project directory.
+
+**Note:** This application is a batch-processing program. The container exits after completing the inventory audit. An exit code of `0` indicates successful execution.
 
 ## Possible Causes of Inventory Discrepancies
 
@@ -238,4 +359,4 @@ GitHub: [@Cheezy18](https://github.com/Cheezy18)
 
 ---
 
-*This project was developed to improve inventory accuracy, identify stock inconsistencies, and support better inventory management in Quick Service Restaurant operations.
+*This project was developed to improve inventory accuracy, identify stock inconsistencies, and support better inventory management in Quick Service Restaurant operations.*
