@@ -379,15 +379,34 @@ class InventoryAudit:
                 self.expected[item] -= converted_qty
         logging.info("Expected stock calculated.")
 
+    
     def detect_negative_stock(self):
+        negative_count = 0
+
         for item, exp_val in self.expected.items():
             if exp_val < -self.FLOAT_TOLERANCE:
+                negative_count += 1
+
                 self.add_issue(
-                    "NEGATIVE EXPECTED STOCK", self.get_display_name(item),
-                    expected=round(exp_val, 4), severity="HIGH",
+                    "NEGATIVE EXPECTED STOCK",
+                    self.get_display_name(item),
+                    expected=round(exp_val, 4),
+                    severity="HIGH",
                     reason="Outgoing transactions exceed available stock.",
                     action="Verify opening stock and outgoing records."
                 )
+
+                logging.warning(
+                    "Negative stock reported for %s: %s",
+                    self.get_display_name(item),
+                    round(exp_val, 4)
+                )
+
+        logging.info(
+            "Negative stock reporting completed. Total issues: %d",
+            negative_count
+        )
+
 
     def analyze_stock(self):
         all_items = self.get_unique_items(list(self.expected.keys()), list(self.stock.keys()))
