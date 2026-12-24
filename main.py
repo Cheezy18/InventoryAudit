@@ -1,3 +1,4 @@
+import math
 import json
 import math
 import logging
@@ -387,13 +388,27 @@ class InventoryAudit:
                 "DAMAGE", "EXPIRED", "THEFT", "ADJUSTMENT_OUT"
             ]:
                 self.expected[item] -= converted_qty
-        logging.info("Inventory management and stock validation: expected stock calculated.")
+        logging.info("Stock validation: expected stock calculated.")
 
     
     def detect_negative_stock(self):
         negative_count = 0
 
         for item, exp_val in self.expected.items():
+
+            # Validate expected stock values
+            if not isinstance(exp_val, (int, float)) or not math.isfinite(exp_val):
+                self.add_issue(
+                    "INVALID EXPECTED STOCK",
+                    self.get_display_name(item),
+                    expected=str(exp_val),
+                    severity="HIGH",
+                    reason="Expected stock contains an invalid numeric value.",
+                    action="Check transaction records and stock calculations."
+                )
+                continue
+
+            # Check for negative stock
             if exp_val < -self.FLOAT_TOLERANCE:
                 negative_count += 1
 
